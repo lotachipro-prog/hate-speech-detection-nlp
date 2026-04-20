@@ -9,7 +9,6 @@
 This project builds a complete automated hate speech detection system using fine-tuned transformer models. The system classifies comments as toxic or non-toxic and provides token-level SHAP explanations showing which words influenced each prediction.
  
 **Live Demo:** https://huggingface.co/spaces/lotachi/hate-speech-detector  
-**Model Repository:** https://huggingface.co/lotachi/hatebert-toxic-classifier  
 **Dataset:** [Jigsaw Toxic Comment Classification Challenge](https://www.kaggle.com/c/jigsaw-toxic-comment-classification-challenge)
  
 ---
