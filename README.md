@@ -30,7 +30,7 @@ Macro F1: 0.8005 | AUC-ROC: 0.9638 | Recall: 0.9041
 ## Repository Structure
  
 ```
-ml-infrastructure-portfolio/
+hate-speech-detection-nlp/
 │
 ├── 01_EDA.ipynb                    # Exploratory data analysis
 ├── 02_baseline.ipynb               # TF-IDF + Logistic Regression baseline
